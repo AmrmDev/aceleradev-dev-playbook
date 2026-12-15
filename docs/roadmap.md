@@ -20,8 +20,11 @@ Este repositório. Organizar produto, conteúdo e decisões antes de construir q
 - Checklist de primeiros 90 dias.
 - Template de currículo internacional.
 
-## Fase 3: interatividade
+## Fase 3: interatividade e IA
 
+- Login pelo Discord restrito a membros do AceleraDev.
+- IA com RAG sobre o conteúdo da plataforma para tirar dúvidas, citando as fontes.
+- Seleção de objetivo da pessoa e geração de perguntas de preparação pela IA.
 - Simulador de mock interview.
 - Flashcards técnicos.
 - Questionário de conhecimentos.
@@ -40,3 +43,4 @@ Perguntas para Pedro e Will decidirem juntos, sem pressa:
 4. Quem mais da comunidade contribui com relatos de entrevista desde o começo?
 5. Os materiais para download entram no lançamento ou na fase 2?
 6. Como a comunidade propõe perguntas reais de entrevistas sem expor empresas ou processos confidenciais?
+7. As decisões de backend e IA listadas em [Backend, IA e autenticação](backend.md): provedor do modelo, índice vetorial, lista final de objetivos e se a landing é pública com o conteúdo fechado para membros.
