@@ -1,2 +1,71 @@
-# aceleradev-dev-playbook
-Dev Playbook do AceleraDev: ideias e documentação de uma plataforma gratuita para se preparar para a primeira vaga gringa. Build your career beyond the code.
+# Dev Playbook do AceleraDev
+
+**Build your career beyond the code.**
+
+Repositório de ideias e documentação de uma plataforma gratuita do AceleraDev para ajudar desenvolvedores a se prepararem para a primeira vaga internacional e a evoluírem tecnicamente e profissionalmente.
+
+> Status atual: fase de ideias e documentação. Ainda não é o site nem a plataforma final. Este repositório existe para organizar o produto, o conteúdo e as decisões antes de qualquer construção.
+
+## A ideia
+
+Muita gente trava na busca pela primeira vaga gringa não por falta de código, mas por falta de preparo no resto: explicar a própria experiência em inglês, responder perguntas técnicas e comportamentais, encarar desafios de algoritmo e system design, entender como funcionam remote worldwide, EOR, visa sponsorship e relocation, e saber se posicionar para recrutadores.
+
+O Dev Playbook do AceleraDev reúne experiências reais, guias práticos, exercícios e recursos sobre entrevistas, inglês técnico, estudos, carreira, engenharia de software e mercado internacional.
+
+Proposta de valor:
+
+- Aprenda com experiências reais.
+- Prepare-se para entrevistas.
+- Desenvolva seu pensamento de engenharia.
+- Construa uma carreira com mais possibilidades.
+
+## Para quem é
+
+- Desenvolvedores iniciantes e juniores.
+- Desenvolvedores backend em evolução para níveis intermediários.
+- Pessoas se preparando para entrevistas técnicas.
+- Desenvolvedores que querem melhorar o inglês técnico.
+- Profissionais interessados em vagas internacionais.
+
+## O que a plataforma vai ter
+
+A página inicial abre com **"Build your career beyond the code"**, explica o que é a plataforma e apresenta as seções. O coração do conteúdo é a preparação para a primeira vaga gringa:
+
+1. **Perguntas técnicas** que mais aparecem e que mais travaram quem já passou pelo processo.
+2. **Perguntas comportamentais** mais comuns, com exemplos de como estruturar a resposta.
+3. **Perguntas de carreira** e posicionamento profissional.
+4. **Desafios técnicos**, incluindo exercícios estilo LeetCode e as estruturas de dados que mais aparecem.
+5. **Desafios de arquitetura e system design**.
+
+Ao redor disso, categorias de apoio:
+
+- **English for Engineers**: inglês técnico e comunicação em entrevistas.
+- **Learn With Purpose**: fundamentos e como estudar de verdade.
+- **Own Your Career**: carreira e posicionamento.
+- **Beyond The Code**: engenharia de software além da implementação.
+- **Go Global**: mercado internacional, modelos de contratação e onde encontrar vagas.
+- **The Developer Toolkit**: ferramentas, materiais e recursos.
+- **Mock interview**: como simular uma entrevista completa e avaliar o próprio desempenho.
+
+## Documentação
+
+- [Produto](docs/produto.md): problema, público, posicionamento, escopo e o que fica fora por enquanto.
+- [Conteúdo](docs/conteudo.md): categorias, artigos iniciais e materiais planejados.
+- [Preparação para a primeira vaga gringa](docs/preparacao-vaga-gringa.md): a jornada completa, das perguntas ao contato com recrutadores.
+- [Diretrizes editoriais](docs/diretrizes-editoriais.md): tom, regras de conteúdo e cuidados com informações de empresas.
+- [Roadmap e decisões abertas](docs/roadmap.md): fases do projeto e o que ainda precisa ser decidido.
+- [Como contribuir](CONTRIBUTING.md): como propor ideias, artigos e correções.
+
+## Quem está construindo
+
+Projeto do AceleraDev, iniciado por Pedro Amorim ([@AmrmDev](https://github.com/AmrmDev)) em colaboração com Willian Figueiredo ([@willradoux](https://github.com/willradoux)).
+
+A base inicial veio do documento mestre "Dev Playbook" (versão 1.0), adaptado de um projeto pessoal para uma plataforma da comunidade. Relatos pessoais continuam assinados por quem viveu a experiência.
+
+## Princípios
+
+- Direto, próximo e prático. Sem promessas milagrosas e sem linguagem de guru.
+- Exemplos reais e aplicação prática antes de teoria solta.
+- Ninguém promete emprego, visto, relocation ou resultado garantido.
+- Nada de informação confidencial, interna ou sensível de empresas.
+- Poucos artigos bons valem mais do que dezenas de páginas superficiais.
