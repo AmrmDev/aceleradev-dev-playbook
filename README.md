@@ -46,12 +46,15 @@ Ao redor disso, categorias de apoio:
 - **Go Global**: mercado internacional, modelos de contratação e onde encontrar vagas.
 - **The Developer Toolkit**: ferramentas, materiais e recursos.
 - **Mock interview**: como simular uma entrevista completa e avaliar o próprio desempenho.
+- **IA da comunidade**: um assistente com RAG sobre o conteúdo da plataforma, que tira dúvidas citando as fontes e gera perguntas de preparação de acordo com o objetivo da pessoa, como Europa presencial, Europa remoto do Brasil ou Europa morando lá e trabalhando remoto.
+- **Acesso fechado**: login pelo Discord, só para quem faz parte do AceleraDev.
 
 ## Documentação
 
 - [Produto](docs/produto.md): problema, público, posicionamento, escopo e o que fica fora por enquanto.
 - [Conteúdo](docs/conteudo.md): categorias, artigos iniciais e materiais planejados.
 - [Preparação para a primeira vaga gringa](docs/preparacao-vaga-gringa.md): a jornada completa, das perguntas ao contato com recrutadores.
+- [Backend, IA e autenticação](docs/backend.md): login pelo Discord para membros, IA com RAG sobre o conteúdo e perguntas geradas pelo objetivo da pessoa.
 - [Diretrizes editoriais](docs/diretrizes-editoriais.md): tom, regras de conteúdo e cuidados com informações de empresas.
 - [Roadmap e decisões abertas](docs/roadmap.md): fases do projeto e o que ainda precisa ser decidido.
 - [Como contribuir](CONTRIBUTING.md): como propor ideias, artigos e correções.
