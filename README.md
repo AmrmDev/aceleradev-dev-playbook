@@ -58,6 +58,34 @@ Ao redor disso, categorias de apoio:
 - [Diretrizes editoriais](docs/diretrizes-editoriais.md): tom, regras de conteúdo e cuidados com informações de empresas.
 - [Roadmap e decisões abertas](docs/roadmap.md): fases do projeto e o que ainda precisa ser decidido.
 - [Como contribuir](CONTRIBUTING.md): como propor ideias, artigos e correções.
+- [Estrutura do projeto](docs/estrutura.md): como o conteúdo se organiza neste repositório.
+
+### Seções de preparo
+
+- [Perguntas técnicas](docs/secoes/perguntas-tecnicas.md)
+- [Perguntas comportamentais](docs/secoes/perguntas-comportamentais.md)
+- [Perguntas de carreira](docs/secoes/perguntas-de-carreira.md)
+- [Desafios técnicos](docs/secoes/desafios-tecnicos.md)
+- [Arquitetura e system design](docs/secoes/arquitetura-system-design.md)
+- [Inglês para entrevistas](docs/secoes/ingles-para-entrevistas.md)
+- [Mock interview](docs/secoes/mock-interview.md)
+
+### Guias por objetivo
+
+- [Europa presencial](docs/objetivos/europa-presencial.md)
+- [Europa remoto do Brasil](docs/objetivos/europa-remoto-do-brasil.md)
+- [Europa morando lá, remoto](docs/objetivos/europa-mor...-remoto.md)
+
+### IA e acesso
+
+- [IA com RAG sobre o conteúdo](docs/ia/rag.md)
+- [Perguntas geradas pelo objetivo](docs/ia/perguntas-por-objetivo.md)
+- [Autenticação pelo Discord](docs/autenticacao-discord.md)
+
+### Checklists
+
+- [Antes da entrevista](docs/checklists/antes-da-entrevista.md)
+- [Candidatura internacional](docs/checklists/candidatura-internacional.md)
 
 ## Quem está construindo
 
