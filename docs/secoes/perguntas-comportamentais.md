@@ -14,9 +14,11 @@ O maior desafio de uma entrevista nem sempre é técnico. Perguntas abertas sobr
 
 ## Apresentação de 60 a 90 segundos
 
-Prepare uma apresentação profissional curta: quem você é, sua experiência principal, as tecnologias com contexto, um resultado concreto e o que você procura agora. Evite contar a vida inteira e evite listar tecnologia sem dizer o que você fez com ela.
+Para o "Tell me a little bit about yourself", use o [método C.A.B.D](mock-interview.md#método-cabd-para-tell-me-a-little-bit-about-yourself): C de presente, A de início e experiência inicial, B de experiência posterior e D do que você busca. Começar pelo presente prende a atenção antes de voltar ao início.
 
-Exercício: grave a apresentação em inglês, assista e avalie clareza, objetividade e se dá para entender o valor que você entrega.
+Evite contar a vida inteira e evite listar tecnologia sem dizer o que você fez com ela.
+
+Exercício: grave a apresentação em inglês seguindo o C.A.B.D, assista e avalie clareza, objetividade e se dá para entender o valor que você entrega.
 
 ## Estruturando histórias
 
