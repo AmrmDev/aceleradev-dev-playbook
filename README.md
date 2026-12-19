@@ -70,6 +70,7 @@ Ao redor disso, categorias de apoio:
 - [Inglês para entrevistas](docs/secoes/ingles-para-entrevistas.md)
 - [Mock interview](docs/secoes/mock-interview.md)
 - [Sites de vagas](docs/secoes/sites-de-vagas.md)
+- [Treinar para LeetCode](docs/secoes/treinar-leetcode.md)
 
 ### Guias por objetivo
 
