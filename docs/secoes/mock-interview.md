@@ -10,6 +10,33 @@ Como simular uma entrevista de verdade, sozinho ou com outra pessoa, e sair da s
 4. Estude o conceito ou refine a resposta.
 5. Repita a simulação e volte na mesma pergunta até explicar com segurança.
 
+## Método C.A.B.D para "Tell me a little bit about yourself"
+
+A pergunta de abertura não é para contar a vida inteira. É para dar ao entrevistador um mapa rápido de quem você é, de onde veio e para onde quer ir. O método C.A.B.D organiza a resposta em quatro blocos, nessa ordem mesmo:
+
+- **C, Current (presente)**: onde você está agora. Cargo atual ou mais recente, área e o que você faz hoje.
+- **A, Arrival (início)**: como você começou e sua experiência inicial. De onde você saiu para chegar até aqui.
+- **B, Building (experiência posterior)**: o que você construiu depois do início. Projetos, responsabilidades e resultados que mostram evolução.
+- **D, Destination (o que você busca)**: o próximo passo que você procura e por que essa vaga faz sentido nele.
+
+Começar pelo presente prende a atenção logo de cara. Depois você volta ao início, mostra a evolução e fecha apontando para a vaga. A resposta inteira fica entre 60 e 90 segundos.
+
+### Estrutura com frases de apoio
+
+```text
+C: "Currently, I work as a [cargo] focused on [área], where I [responsabilidade principal]."
+A: "I started my career in [início], working with [experiência inicial]."
+B: "After that, I moved into [experiência posterior], where I [projeto ou resultado concreto]."
+D: "Now I'm looking for [o que você busca], and that's why this role caught my attention."
+```
+
+### Cuidados
+
+- Cada bloco com uma ou duas frases. Se um bloco virar parágrafo, a resposta perdeu o ritmo.
+- Tecnologia entra com contexto, ligada ao que você fez, nunca como lista solta.
+- O bloco D precisa conectar com a vaga da entrevista, não ser um desejo genérico.
+- Prepare os pontos, não o texto decorado palavra por palavra. Na simulação, responda usando o C.A.B.D até a ordem virar automática.
+
 ## Formatos
 
 - **Sozinho, gravando**: sorteie perguntas do banco, responda cronometrando e ouça a gravação avaliando clareza e objetividade.
