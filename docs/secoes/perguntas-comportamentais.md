@@ -5,7 +5,7 @@ O maior desafio de uma entrevista nem sempre é técnico. Perguntas abertas sobr
 ## As que mais aparecem
 
 - Tell me a little bit about yourself.
-- Walk me through your experience with this technology or project.
+- Walk me through your experience with X or Y project.
 - Tell me about a challenging technical problem you solved.
 - Tell me about a time you disagreed with a technical decision.
 - Tell me about a mistake you made and what you learned.
