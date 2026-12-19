@@ -69,6 +69,7 @@ Ao redor disso, categorias de apoio:
 - [Arquitetura e system design](docs/secoes/arquitetura-system-design.md)
 - [Inglês para entrevistas](docs/secoes/ingles-para-entrevistas.md)
 - [Mock interview](docs/secoes/mock-interview.md)
+- [Sites de vagas](docs/secoes/sites-de-vagas.md)
 
 ### Guias por objetivo
 
