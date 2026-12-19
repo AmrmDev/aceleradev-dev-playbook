@@ -60,3 +60,9 @@ D: "Now I'm looking for [o que você busca], and that's why this role caught my 
 - Gaps: quais temas entram na lista de estudo da semana?
 
 Registre os gaps a cada sessão. Mock sem registro vira só sensação, e sensação não mostra evolução.
+
+## Prompt pronto para praticar
+
+O [mock-interview-prompt](https://github.com/AmrmDev/mock-interview-prompt) é um prompt de mock interview por voz, feito para usar no modo de voz do ChatGPT. Ele captura gaps, prolixidade e conteúdo técnico raso, avalia estrutura, precisão e inglês, e fecha a sessão com nota, respostas modelo e um bloco de gaps para registrar e estudar depois.
+
+O prompt ainda está sendo aprimorado, então vale conferir o repositório para pegar a versão mais recente.
