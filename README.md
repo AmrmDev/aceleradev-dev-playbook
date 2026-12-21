@@ -13,26 +13,26 @@ Uma plataforma gratuita da comunidade para preparar desenvolvedores para a **pri
 > [!NOTE]
 > **Status atual:** fase de ideias e documentação. Ainda não é o site nem a plataforma final. Este repositório organiza o produto, o conteúdo e as decisões antes de qualquer construção.
 
-## A ideia
+## ✨ A ideia
 
 Muita gente trava na busca pela primeira vaga gringa não por falta de código, mas por falta de preparo no resto: explicar a própria experiência em inglês, responder perguntas técnicas e comportamentais, encarar desafios de algoritmo e system design, entender como funcionam remote worldwide, EOR, visa sponsorship e relocation, e saber se posicionar para recrutadores.
 
-O Dev Playbook do AceleraDev reúne experiências reais, guias práticos, exercícios e recursos sobre entrevistas, inglês técnico, estudos, carreira, engenharia de software e mercado internacional.
+O Dev Playbook reúne experiências reais, guias práticos, exercícios e recursos sobre entrevistas, inglês técnico, estudos, carreira, engenharia de software e mercado internacional.
 
-Proposta de valor:
+| Proposta | Na prática |
+|---|---|
+| **Aprenda com experiências reais** | Relatos de quem passou pelo processo, assinados por quem viveu |
+| **Prepare-se para entrevistas** | Perguntas, desafios, mock e método, sem decorar resposta |
+| **Desenvolva pensamento de engenharia** | Fundamento, trade-off e decisão explicada com clareza |
+| **Construa mais possibilidades** | Carreira que não depende de um único mercado |
 
-- Aprenda com experiências reais.
-- Prepare-se para entrevistas.
-- Desenvolva seu pensamento de engenharia.
-- Construa uma carreira com mais possibilidades.
+## 🎯 Para quem é
 
-## Para quem é
-
-- Desenvolvedores iniciantes e juniores.
-- Desenvolvedores backend em evolução para níveis intermediários.
-- Pessoas se preparando para entrevistas técnicas.
-- Desenvolvedores que querem melhorar o inglês técnico.
-- Profissionais interessados em vagas internacionais.
+- Desenvolvedores iniciantes e juniores
+- Backend em evolução para níveis intermediários
+- Quem está se preparando para entrevista técnica
+- Quem quer melhorar o inglês técnico
+- Quem mira vaga internacional, presencial ou remota
 
 ## 🧭 Comece pelo seu objetivo
 
@@ -122,10 +122,10 @@ Projeto do AceleraDev, iniciado por Pedro Amorim ([@AmrmDev](https://github.com/
 
 A base inicial veio do documento mestre "Dev Playbook" (versão 1.0), adaptado de um projeto pessoal para uma plataforma da comunidade. Relatos pessoais continuam assinados por quem viveu a experiência.
 
-## Princípios
+## 🌱 Princípios
 
-- Direto, próximo e prático. Sem promessas milagrosas e sem linguagem de guru.
-- Exemplos reais e aplicação prática antes de teoria solta.
-- Ninguém promete emprego, visto, relocation ou resultado garantido.
-- Nada de informação confidencial, interna ou sensível de empresas.
-- Poucos artigos bons valem mais do que dezenas de páginas superficiais.
+- **Direto, próximo e prático.** Sem promessa milagrosa e sem linguagem de guru.
+- **Exemplo real antes de teoria solta.** Aplicação prática primeiro.
+- **Ninguém promete** emprego, visto, relocation ou resultado garantido.
+- **Nada confidencial** de empresa, nunca.
+- **Poucos artigos bons** valem mais que dezenas de páginas superficiais.
