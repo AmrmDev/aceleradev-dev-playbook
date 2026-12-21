@@ -68,6 +68,8 @@ Plataformas para acompanhar:
 8. [SwissDevJobs](https://swissdevjobs.ch/)
 9. [LinkedIn Jobs](https://www.linkedin.com/jobs/)
 
+Essa é a lista curta. A completa, com 79 sites organizados por objetivo, fica em [sites de vagas](secoes/sites-de-vagas.md).
+
 Disponibilidade, filtros e condições mudam com o tempo. Nenhuma plataforma garante sponsorship. Confirme o suporte de visto na descrição da vaga ou com o recrutador.
 
 Termos de busca úteis:
