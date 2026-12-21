@@ -18,7 +18,7 @@ Trabalhar para empresa europeia ou internacional morando no Brasil. Sem mudança
 
 ## Onde procurar
 
-Vagas remote worldwide e LATAM em plataformas internacionais e LinkedIn, sempre conferindo país de residência aceito e modelo de contratação no anúncio.
+Vagas remote worldwide e LATAM em plataformas internacionais e LinkedIn, sempre conferindo país de residência aceito e modelo de contratação no anúncio. A lista completa de sites, com a parte de remoto worldwide e LATAM, fica em [sites de vagas](../secoes/sites-de-vagas.md).
 
 Termos de busca úteis: Software Engineer Remote Worldwide, Backend Engineer Remote LATAM, Go Developer Remote.
 
