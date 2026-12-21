@@ -18,7 +18,7 @@ Morar na Europa e trabalhar remoto, para empresa do mesmo país, de outro país 
 
 ## Onde procurar
 
-Plataformas europeias como Landing.jobs, Arbeitnow, GermanTechJobs, SwissDevJobs e LinkedIn Jobs, filtrando por remoto e país de residência aceito.
+Plataformas europeias como Landing.jobs, Arbeitnow, GermanTechJobs, SwissDevJobs e LinkedIn Jobs, filtrando por remoto e país de residência aceito. A lista completa de sites, com os boards por país, fica em [sites de vagas](../secoes/sites-de-vagas.md).
 
 ## Cuidados
 
