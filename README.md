@@ -68,16 +68,17 @@ Ao redor disso, categorias de apoio:
 - **IA da comunidade**: um assistente com RAG sobre o conteúdo da plataforma, que tira dúvidas citando as fontes e gera perguntas de preparação de acordo com o objetivo da pessoa, como Europa presencial, Europa remoto do Brasil ou Europa morando lá e trabalhando remoto.
 - **Acesso fechado**: login pelo Discord, só para quem faz parte do AceleraDev.
 
-## Documentação
+## 🛠️ Documentação do produto
 
-- [Produto](docs/produto.md): problema, público, posicionamento, escopo e o que fica fora por enquanto.
-- [Conteúdo](docs/conteudo.md): categorias, artigos iniciais e materiais planejados.
-- [Preparação para a primeira vaga gringa](docs/preparacao-vaga-gringa.md): a jornada completa, das perguntas ao contato com recrutadores.
-- [Backend, IA e autenticação](docs/backend.md): login pelo Discord para membros, IA com RAG sobre o conteúdo e perguntas geradas pelo objetivo da pessoa.
-- [Diretrizes editoriais](docs/diretrizes-editoriais.md): tom, regras de conteúdo e cuidados com informações de empresas.
-- [Roadmap e decisões abertas](docs/roadmap.md): fases do projeto e o que ainda precisa ser decidido.
-- [Como contribuir](CONTRIBUTING.md): como propor ideias, artigos e correções.
-- [Estrutura do projeto](docs/estrutura.md): como o conteúdo se organiza neste repositório.
+| Documento | Conteúdo |
+|---|---|
+| [Produto](docs/produto.md) | Problema, público, posicionamento e escopo |
+| [Conteúdo](docs/conteudo.md) | Categorias, artigos iniciais e materiais planejados |
+| [Preparação para a primeira vaga gringa](docs/preparacao-vaga-gringa.md) | A jornada completa, das perguntas ao contato com recrutadores |
+| [Backend, IA e autenticação](docs/backend.md) | Discord, RAG e perguntas pelo objetivo |
+| [Diretrizes editoriais](docs/diretrizes-editoriais.md) | Tom, regras de conteúdo e cuidados |
+| [Roadmap e decisões abertas](docs/roadmap.md) | Fases do projeto e o que falta decidir |
+| [Estrutura do projeto](docs/estrutura.md) | Como o conteúdo se organiza neste repositório |
 
 ## 📚 Mapa do conteúdo
 
@@ -116,11 +117,25 @@ A plataforma nasce para a comunidade: login pelo Discord, só para quem faz part
 - [Antes da entrevista](docs/checklists/antes-da-entrevista.md): o que revisar na véspera e no dia
 - [Candidatura internacional](docs/checklists/candidatura-internacional.md): do anúncio ao envio, sem esquecer o básico
 
-## Quem está construindo
+## 👥 Quem está construindo
 
-Projeto do AceleraDev, iniciado por Pedro Amorim ([@AmrmDev](https://github.com/AmrmDev)) em colaboração com Willian Figueiredo ([@willradoux](https://github.com/willradoux)).
+Projeto do **AceleraDev**, iniciado por Pedro Amorim ([@AmrmDev](https://github.com/AmrmDev)) em colaboração com Willian Figueiredo ([@willradoux](https://github.com/willradoux)).
 
 A base inicial veio do documento mestre "Dev Playbook" (versão 1.0), adaptado de um projeto pessoal para uma plataforma da comunidade. Relatos pessoais continuam assinados por quem viveu a experiência.
+
+## 🤝 Como contribuir
+
+Ideia, correção, relato de entrevista ou site de vagas que faltou na lista: tudo bem-vindo. Veja o [guia de contribuição](CONTRIBUTING.md) para propor do jeito certo, sem expor empresa nem prometer o que não dá para garantir.
+
+---
+
+<div align="center">
+
+**Build your career beyond the code.** 🌍
+
+Feito pela comunidade AceleraDev, para quem quer ir mais longe.
+
+</div>
 
 ## 🌱 Princípios
 
