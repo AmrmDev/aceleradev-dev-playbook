@@ -18,7 +18,7 @@ Morar na Europa e trabalhar presencial ou híbrido. É o caminho de quem quer mu
 
 ## Onde procurar
 
-Plataformas com filtro de sponsorship e relocation, como EuropeVisaJobs, Relocate.me, FirstSeen, Landing.jobs e LinkedIn Jobs. Disponibilidade e filtros mudam com o tempo e nenhuma plataforma garante sponsorship. A lista completa fica no guia de preparação.
+Plataformas com filtro de sponsorship e relocation, como EuropeVisaJobs, Relocate.me, FirstSeen, Landing.jobs e LinkedIn Jobs. Disponibilidade e filtros mudam com o tempo e nenhuma plataforma garante sponsorship. A lista completa, organizada por objetivo, fica em [sites de vagas](../secoes/sites-de-vagas.md).
 
 Termos de busca úteis: Backend Engineer Visa Sponsorship, Go Developer Relocation, Software Engineer Germany Visa, Backend Engineer Netherlands.
 
