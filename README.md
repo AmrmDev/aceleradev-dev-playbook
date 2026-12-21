@@ -1,10 +1,17 @@
-# Dev Playbook do AceleraDev
+<div align="center">
 
-**Build your career beyond the code.**
+# 🌍 Dev Playbook do AceleraDev
 
-Repositório de ideias e documentação de uma plataforma gratuita do AceleraDev para ajudar desenvolvedores a se prepararem para a primeira vaga internacional e a evoluírem tecnicamente e profissionalmente.
+### Build your career beyond the code.
 
-> Status atual: fase de ideias e documentação. Ainda não é o site nem a plataforma final. Este repositório existe para organizar o produto, o conteúdo e as decisões antes de qualquer construção.
+Uma plataforma gratuita da comunidade para preparar desenvolvedores para a **primeira vaga internacional**, com experiências reais, guias práticos e treino de entrevista.
+
+[Comece pelo seu objetivo](#-comece-pelo-seu-objetivo) · [Mapa do conteúdo](#-mapa-do-conteúdo) · [Sites de vagas](docs/secoes/sites-de-vagas.md) · [Como contribuir](CONTRIBUTING.md)
+
+</div>
+
+> [!NOTE]
+> **Status atual:** fase de ideias e documentação. Ainda não é o site nem a plataforma final. Este repositório organiza o produto, o conteúdo e as decisões antes de qualquer construção.
 
 ## A ideia
 
