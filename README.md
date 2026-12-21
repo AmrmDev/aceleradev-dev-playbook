@@ -34,6 +34,18 @@ Proposta de valor:
 - Desenvolvedores que querem melhorar o inglês técnico.
 - Profissionais interessados em vagas internacionais.
 
+## 🧭 Comece pelo seu objetivo
+
+Cada caminho pede um preparo diferente. Escolha o seu e siga o guia:
+
+| Objetivo | O que muda | Guia |
+|---|---|---|
+| **Europa presencial** | Visa sponsorship explícito, relocation e mudança de país | [Europa presencial](docs/objetivos/europa-presencial.md) |
+| **Europa remoto do Brasil** | Remote worldwide de verdade, EOR, fuso e comunicação assíncrona | [Europa remoto do Brasil](docs/objetivos/europa-remoto-do-brasil.md) |
+| **Europa morando lá, remoto** | Residência legal primeiro, remote within EU e contrato local ou EOR | [Europa morando lá, remoto](docs/objetivos/europa-mor...-remoto.md) |
+
+Depois do guia, monte sua busca na [lista completa de sites de vagas](docs/secoes/sites-de-vagas.md), com 79 sites organizados por objetivo, país e modelo de trabalho.
+
 ## O que a plataforma vai ter
 
 A página inicial abre com **"Build your career beyond the code"**, explica o que é a plataforma e apresenta as seções. O coração do conteúdo é a preparação para a primeira vaga gringa:
