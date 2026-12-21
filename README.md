@@ -97,20 +97,24 @@ Ao redor disso, categorias de apoio:
 
 ### Guias por objetivo
 
-- [Europa presencial](docs/objetivos/europa-presencial.md)
-- [Europa remoto do Brasil](docs/objetivos/europa-remoto-do-brasil.md)
-- [Europa morando lá, remoto](docs/objetivos/europa-mor...-remoto.md)
+- 🇪🇺 [Europa presencial](docs/objetivos/europa-presencial.md): sponsorship, relocation e processo completo
+- 🇧🇷 [Europa remoto do Brasil](docs/objetivos/europa-remoto-do-brasil.md): remote worldwide, EOR e fuso
+- 🏠 [Europa morando lá, remoto](docs/objetivos/europa-mor...-remoto.md): residência, remote within EU e contrato
 
-### IA e acesso
+### 🤖 IA e acesso fechado
 
-- [IA com RAG sobre o conteúdo](docs/ia/rag.md)
-- [Perguntas geradas pelo objetivo](docs/ia/perguntas-por-objetivo.md)
-- [Autenticação pelo Discord](docs/autenticacao-discord.md)
+A plataforma nasce para a comunidade: login pelo Discord, só para quem faz parte do AceleraDev, e uma IA treinada no conteúdo aprovado para tirar dúvida citando fonte e gerar perguntas pelo seu objetivo.
 
-### Checklists
+| Peça | Como funciona |
+|---|---|
+| [IA com RAG sobre o conteúdo](docs/ia/rag.md) | Responde a partir do conteúdo da plataforma, sem inventar |
+| [Perguntas geradas pelo objetivo](docs/ia/perguntas-por-objetivo.md) | O foco muda conforme o caminho que você escolheu |
+| [Autenticação pelo Discord](docs/autenticacao-discord.md) | Membership conferida na guild, não-membro não entra |
 
-- [Antes da entrevista](docs/checklists/antes-da-entrevista.md)
-- [Candidatura internacional](docs/checklists/candidatura-internacional.md)
+### ✅ Checklists
+
+- [Antes da entrevista](docs/checklists/antes-da-entrevista.md): o que revisar na véspera e no dia
+- [Candidatura internacional](docs/checklists/candidatura-internacional.md): do anúncio ao envio, sem esquecer o básico
 
 ## Quem está construindo
 
