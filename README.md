@@ -79,17 +79,21 @@ Ao redor disso, categorias de apoio:
 - [Como contribuir](CONTRIBUTING.md): como propor ideias, artigos e correções.
 - [Estrutura do projeto](docs/estrutura.md): como o conteúdo se organiza neste repositório.
 
+## 📚 Mapa do conteúdo
+
 ### Seções de preparo
 
-- [Perguntas técnicas](docs/secoes/perguntas-tecnicas.md)
-- [Perguntas comportamentais](docs/secoes/perguntas-comportamentais.md)
-- [Perguntas de carreira](docs/secoes/perguntas-de-carreira.md)
-- [Desafios técnicos](docs/secoes/desafios-tecnicos.md)
-- [Arquitetura e system design](docs/secoes/arquitetura-system-design.md)
-- [Inglês para entrevistas](docs/secoes/ingles-para-entrevistas.md)
-- [Mock interview](docs/secoes/mock-interview.md)
-- [Sites de vagas](docs/secoes/sites-de-vagas.md)
-- [Treinar para LeetCode](docs/secoes/treinar-leetcode.md)
+| Seção | O que você encontra |
+|---|---|
+| [Perguntas técnicas](docs/secoes/perguntas-tecnicas.md) | As que mais aparecem e mais travaram, com framework de resposta |
+| [Perguntas comportamentais](docs/secoes/perguntas-comportamentais.md) | Histórias, estrutura e apresentação de 60 a 90 segundos |
+| [Perguntas de carreira](docs/secoes/perguntas-de-carreira.md) | Destino, salário, sponsorship e posicionamento |
+| [Desafios técnicos](docs/secoes/desafios-tecnicos.md) | Exercícios LeetCode e HackerRank nível entrevista |
+| [Treinar para LeetCode](docs/secoes/treinar-leetcode.md) | O que estudar e o método de praticar todos os dias |
+| [Arquitetura e system design](docs/secoes/arquitetura-system-design.md) | Roteiro, temas e trade-offs para explicar sistema em inglês |
+| [Inglês para entrevistas](docs/secoes/ingles-para-entrevistas.md) | Falar, ouvir sem traduzir, ler docs e não travar |
+| [Mock interview](docs/secoes/mock-interview.md) | Método C.A.B.D, simulação completa e prompt pronto |
+| [Sites de vagas](docs/secoes/sites-de-vagas.md) | 79 sites por objetivo, país e modelo de trabalho |
 
 ### Guias por objetivo
 
