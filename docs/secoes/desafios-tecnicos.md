@@ -99,6 +99,8 @@ Em processo backend europeu, principalmente fintech, assessment também cobra SQ
 - Teste com casos de borda antes de dizer que terminou: vazio, um elemento, duplicados, valores grandes.
 - Registre os gaps: padrão que você não reconheceu vira tema da próxima sessão.
 
+O método completo, com a regra de praticar todos os dias, fica em [treinar para LeetCode](treinar-leetcode.md).
+
 ## Complexidade sem medo
 
 Saiba dizer tempo e memória da sua solução e por quê. "É O(n) porque passo pelo array uma vez e o hash map guarda no máximo n itens" vale mais do que decorar tabela.
